@@ -83,29 +83,6 @@ The following results are based on the project dataset:
 - Investigate regional differences, particularly the lower repeat rate in the South.
 - Use longer inactivity windows for categories with naturally infrequent purchase cycles, such as electronics and appliances.
 - Measure campaign impact with a holdout group that does not receive the offer.
-**Repository Structure**
-A suggested structure for publishing the project:
-Customer-Repeat-Purchase-Analysis/
-├── README.md
-├── data/
-│   ├── order_details.csv
-│   ├── customer_details.csv
-│   ├── product_details.csv
-│   ├── location_details.csv
-│   └── date_details.csv
-├── sql/
-│   ├── table_creation.sql
-│   ├── indexes.sql
-│   └── customer_repeat_purchase_analysis.sql
-├── powerbi/
-│   └── customer_repeat_purchase_dashboard.pbix
-**How to Use**
-1. Create the five tables in PostgreSQL, creating dimension tables before the fact table so the foreign-key references can be applied.
-2. Load the corresponding dataset into the tables.
-3. Create the indexes used by the analysis.
-4. Run the SQL queries to generate customer-level metrics, purchase intervals, revenue comparisons, and lifecycle segments.
-5. Open the Power BI file in Power BI Desktop and refresh the data connections.
-6. Review the four dashboard pages to explore purchase behavior, retention risk, and recommended campaign actions.
 **Conclusion**
 This project demonstrates how SQL and Power BI can be used together to turn order-level data into customer retention insights. It identifies one-time and repeat buyers, measures how quickly customers return, highlights the revenue value of repeat customers, and provides customer segments that can guide loyalty and re-engagement strategies.
 

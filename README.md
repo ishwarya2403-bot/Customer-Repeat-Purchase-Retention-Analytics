@@ -1,3 +1,5 @@
+Customer Repeat Purchase & Retention Analytics
+A SQL and Power BI case study for an online grocery delivery business (Blinkit-inspired)
 Project Overview
 This project analyzes customer purchasing behavior for an online grocery delivery business using PostgreSQL 18 and Microsoft Power BI Desktop. The objective is to understand how often customers return after their first purchase, how much revenue repeat customers contribute, and which customers may need retention or re-engagement campaigns.
 
